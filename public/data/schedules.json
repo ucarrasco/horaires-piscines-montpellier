@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-03T03:23:45.140Z",
+  "generatedAt": "2026-12-04T04:57:06.773Z",
   "window": {
-    "start": "2026-11-26",
-    "end": "2026-12-10",
+    "start": "2026-11-27",
+    "end": "2026-12-11",
     "dates": [
-      "2026-11-26",
       "2026-11-27",
       "2026-11-28",
       "2026-11-29",
@@ -18,15 +17,16 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ]
   },
   "periodsInWindow": [
     {
       "period": "term",
       "label": null,
-      "start": "2026-11-26",
-      "end": "2026-12-10"
+      "start": "2026-11-27",
+      "end": "2026-12-11"
     }
   ],
   "pools": [
@@ -239,7 +239,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -253,21 +253,6 @@
       "networkClaims": [],
       "notes": "Les horaires hebdomadaires correspondent à l'ouverture de l'établissement. Ouverture du bassin ludique : en période scolaire du lundi au vendredi 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; en vacances scolaires du lundi au vendredi 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. Le toboggan est actuellement fermé. Évacuation des bassins 30 min avant la fermeture ; vente des billets jusqu'à 20h30 (lun-ven) et 18h15 (sam-dim).",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "21:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -408,7 +393,7 @@
           "exceptional": false,
           "events": [
             "Téléthon 2026 : journée festive et solidaire avec animations aquatiques (jardin aquatique de 9h à 18h, Escape Pool, Sport santé, aquabike, aquaboxing, aquagym géant, initiations à l'apnée, baptêmes de plongée). Entrée solidaire : 3 €.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -479,6 +464,21 @@
         {
           "date": "2026-12-10",
           "day": "thursday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "21:30",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
           "period": "term",
           "slots": [
             {
@@ -823,7 +823,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -837,33 +837,6 @@
       "networkClaims": [],
       "notes": "La page donne deux grilles distinctes : bassin extérieur 50 m et bassins intérieurs. Pas d'horaires d'établissement global ni de distinction période scolaire/vacances. Les créneaux enregistrés combinent les deux espaces (amplitude la plus large par jour). Bassin extérieur 50 m : Lun 9h-14h30 et 17h-20h, Mar 11h-14h30, Mer 11h-16h, Jeu 11h-14h30 et 17h-20h, Ven 11h-14h30, Sam 9h-13h, Dim fermé. Bassins intérieurs : Lun 9h-14h, Mar 12h-14h et 17h-20h, Mer 12h-16h, Jeu 12h-14h, Ven 12h-14h et 17h-20h, Sam 9h-13h, Dim 9h-13h. Horaires en vigueur à partir du lundi 31 août 2026.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:00",
-              "end": "14:30",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs"
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": [
-            "Réouverture de l'établissement aux horaires habituels"
-          ]
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -1063,7 +1036,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -1161,6 +1134,31 @@
           "events": [
             "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles"
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": "Bassins intérieurs"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassins intérieurs"
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -1169,8 +1167,49 @@
       "name": "Piscine Poséidon",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-poseidon",
       "status": "ok",
-      "scrapedAt": "2026-11-27T13:26:25.932Z",
+      "scrapedAt": "2026-12-04T04:56:50.901Z",
       "sourceHash": "42e8be4575a7bdb84537b9e731d3284a",
+      "events": [
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "description": "Téléthon : opération solidaire, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon. Ouverture habituelle.",
+          "closed": false,
+          "slots": null
+        },
+        {
+          "start": "2026-12-10",
+          "end": null,
+          "description": "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles.",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée sera reversée au profit de l'AFM-Téléthon.",
+          "closed": false,
+          "slots": null,
+          "inferredFrom": {
+            "poolId": "heracles",
+            "poolName": "Piscine Héraclès",
+            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
+          }
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "scope": "all_other_pools",
+          "pools": [],
+          "closed": false,
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
+          "description_note": null
+        }
+      ],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation des bassins. Un programme des vacances de la Toussaint est téléchargeable mais sans dates précises sur la page.",
       "periods": {
         "term": {
           "monday": [
@@ -1336,55 +1375,7 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Téléthon : opération solidaire, l'intégralité des recettes des entrées est reversée à l'AFM-Téléthon. Ouverture habituelle.",
-          "closed": false,
-          "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée sera reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "scope": "all_other_pools",
-          "pools": [],
-          "closed": false,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
-        }
-      ],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation) et la vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de la Toussaint est téléchargeable mais ne donne pas de dates précises.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -1534,7 +1525,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Téléthon : opération solidaire, l'intégralité des recettes des entrées est reversée à l'AFM-Téléthon. Ouverture habituelle.",
+            "Téléthon : opération solidaire, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon. Ouverture habituelle.",
             "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée sera reversée au profit de l'AFM-Téléthon."
           ]
         },
@@ -1607,10 +1598,26 @@
           "date": "2026-12-10",
           "day": "thursday",
           "period": "term",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles."
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
           "slots": [
             {
-              "start": "12:00",
+              "start": "09:00",
               "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
               "label": null
             }
           ],
@@ -1810,7 +1817,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -1833,21 +1840,6 @@
       ],
       "notes": "Le dispositif de mise à l'eau pour les personnes à mobilité réduite est momentanément indisponible. L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation) ; la vente des billets se termine 15 min avant l'évacuation.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -1998,7 +1990,7 @@
           "exceptional": false,
           "events": [
             "Téléthon : chaque entrée compte ! L'intégralité des recettes des entrées sera reversée au profit de l'AFM-Téléthon.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -2076,6 +2068,26 @@
           "events": [
             "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -2262,7 +2274,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -2285,21 +2297,6 @@
       ],
       "notes": "Bassin de 25 mètres avec 4 couloirs, piscine de type « tournesol ». Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Un programme des vacances de la Toussaint est disponible en téléchargement (dates non précisées).",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -2450,7 +2447,7 @@
           "exceptional": false,
           "events": [
             "Samedi 5 décembre – Opération Téléthon : venez nager comme à votre habitude, l'intégralité des recettes des entrées sera reversée au profit de l'AFM-Téléthon.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -2526,6 +2523,26 @@
             {
               "start": "12:00",
               "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
               "label": null
             }
           ],
@@ -2681,7 +2698,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -2695,26 +2712,6 @@
       "networkClaims": [],
       "notes": "La piscine est indiquée comme « Fermé au public » en haut de page. Fermée durant les grandes vacances scolaires (aucune date précise donnée). Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Bassin de 5 couloirs de 25 m.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "07:30",
-              "end": "09:00",
-              "label": null
-            },
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -2860,7 +2857,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -2941,6 +2938,26 @@
             {
               "start": "12:00",
               "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
               "label": null
             }
           ],
@@ -3133,7 +3150,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -3156,26 +3173,6 @@
       ],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le jeudi en période scolaire, le petit bassin ferme à 18h.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": "petit bassin 18h"
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -3320,7 +3317,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -3398,6 +3395,21 @@
           "events": [
             "Fermeture au public de 12h à 14h en raison de l'organisation des élections professionnelles."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -3591,7 +3603,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -3615,21 +3627,6 @@
       ],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation), la vente des billets se termine 15 min avant l'évacuation. La fermeture du 10 décembre ne concerne que la plage horaire 11h-14h.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -3780,7 +3777,7 @@
           "exceptional": false,
           "events": [
             "Téléthon : opération solidaire, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon. Horaires habituels.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -3858,6 +3855,26 @@
           "events": [
             "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -4051,7 +4068,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -4074,26 +4091,6 @@
       ],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Piscine de type \"tournesol\" avec ouverture de la coupole en saison estivale.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -4239,7 +4236,7 @@
           "exceptional": false,
           "events": [
             "Téléthon : chaque entrée compte, l'intégralité des recettes est reversée à l'AFM-Téléthon. Nage habituelle.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -4317,6 +4314,21 @@
           "events": [
             "Fermeture au public de 12h à 14h en raison de l'organisation des élections professionnelles."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -4503,7 +4515,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -4526,21 +4538,6 @@
       ],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation) ; la vente des billets se termine 15 min avant l'évacuation. Bassin de 25 m avec 4 couloirs, piscine de type tournesol.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:15",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -4691,7 +4688,7 @@
           "exceptional": false,
           "events": [
             "Téléthon — opération solidaire : venez nager comme à votre habitude, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -4767,6 +4764,26 @@
             {
               "start": "11:15",
               "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
               "label": null
             }
           ],
@@ -4925,7 +4942,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -4954,21 +4971,6 @@
       ],
       "notes": "À compter du lundi 31 août 2026, passage aux horaires d'hiver (11h30-14h30 du lundi au vendredi, fermé samedi et dimanche). Bassin extérieur de 25m chauffé à 27° minimum. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Les horaires d'été ne précisent pas de dates exactes.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:30",
-              "end": "14:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -5085,7 +5087,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -5152,6 +5154,21 @@
           "events": [
             "En raison de l'organisation des élections professionnelles, l'établissement sera fermé au public de 12h à 14h."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "11:30",
+              "end": "14:30",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -5345,7 +5362,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -5368,26 +5385,6 @@
       ],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture en période scolaire, 30 min en période estivale. La vente des billets se termine 15 min avant l'évacuation en période scolaire, 30 min en période estivale.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -5533,7 +5530,7 @@
           "exceptional": false,
           "events": [
             "Opération Téléthon : venez nager comme à votre habitude, l'intégralité des recettes des entrées sera reversée au profit de l'AFM-Téléthon.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -5611,6 +5608,21 @@
           "events": [
             "Fermeture au public en raison de l'organisation des élections professionnelles, de 12h à 14h."
           ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -5619,8 +5631,59 @@
       "name": "Piscine Alfred Nakache",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-alfred-nakache",
       "status": "ok",
-      "scrapedAt": "2026-11-26T13:29:36.908Z",
+      "scrapedAt": "2026-12-04T04:57:05.838Z",
       "sourceHash": "ed9f878c54c860058ef8464e0d0dd0d1",
+      "events": [
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "description": "Samedi 5 décembre – Opération Téléthon : chaque entrée est reversée au profit de l'AFM-Téléthon. Ouverture habituelle.",
+          "closed": false,
+          "slots": null
+        },
+        {
+          "start": "2026-12-10",
+          "end": null,
+          "description": "Fermeture temporaire de l'établissement au public de 12h à 14h en raison de l'organisation des élections professionnelles.",
+          "closed": false,
+          "slots": [
+            {
+              "start": "11:30",
+              "end": "12:00",
+              "label": null
+            },
+            {
+              "start": "16:30",
+              "end": "20:00",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
+          "closed": false,
+          "slots": null,
+          "inferredFrom": {
+            "poolId": "poseidon",
+            "poolName": "Piscine Poséidon",
+            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-poseidon"
+          }
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [
+        {
+          "start": "2026-12-05",
+          "end": null,
+          "scope": "all_pools",
+          "pools": [],
+          "closed": false,
+          "description": "Samedi 5 décembre – Opération Téléthon : toutes les piscines du réseau se mobilisent, chaque entrée est reversée au profit de l'AFM-Téléthon."
+        }
+      ],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Horaire du mardi écrit \\\"12:00-1400\\\" sur la page (interprété 12:00-14:00).",
       "periods": {
         "term": {
           "monday": [
@@ -5791,60 +5854,7 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Téléthon : chaque entrée compte, l'intégralité des recettes des entrées sera reversée au profit de l'AFM-Téléthon. Ouverture habituelle.",
-          "closed": false,
-          "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "poseidon",
-            "poolName": "Piscine Poséidon",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-poseidon"
-          }
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "scope": "all_other_pools",
-          "pools": [],
-          "closed": false,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent pour une opération solidaire. Chaque entrée sera reversée au profit de l'AFM-Téléthon."
-        }
-      ],
-      "notes": "Bassin sportif de 25m, 5 couloirs, profondeur constante 2m. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Un programme des vacances de la Toussaint est disponible en PDF (dates non précisées sur la page).",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:30",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "16:30",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -5994,8 +6004,8 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Téléthon : chaque entrée compte, l'intégralité des recettes des entrées sera reversée au profit de l'AFM-Téléthon. Ouverture habituelle.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre – Opération Téléthon : chaque entrée est reversée au profit de l'AFM-Téléthon. Ouverture habituelle.",
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -6075,12 +6085,29 @@
           "slots": [
             {
               "start": "11:30",
-              "end": "14:00",
+              "end": "12:00",
               "label": null
             },
             {
               "start": "16:30",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": true,
+          "events": [
+            "Fermeture temporaire de l'établissement au public de 12h à 14h en raison de l'organisation des élections professionnelles."
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "11:30",
+              "end": "14:00",
               "label": null
             }
           ],
@@ -6280,7 +6307,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -6294,26 +6321,6 @@
       "networkClaims": [],
       "notes": "Bassin ludique accessible à partir de 17h les lundis et jeudis. Partiellement inaccessible aux heures de cours. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation). Vente des billets terminée 15 min avant l'évacuation. Réseau de 14 piscines (Montpellier Méditerranée Métropole).",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "16:30",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -6455,7 +6462,7 @@
           "exceptional": false,
           "events": [
             "Journée solidaire Téléthon : baptêmes de plongée (9h30-12h30) et cours d'aquabike (Aquabike Boost à 10h, Aquabike Power à 11h). Entrée solidaire 3 €. Inscription en ligne obligatoire pour les cours d'aquabike.",
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -6536,6 +6543,21 @@
             {
               "start": "16:30",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
               "label": null
             }
           ],
@@ -6721,7 +6743,7 @@
         {
           "start": "2026-12-05",
           "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon.",
+          "description": "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon.",
           "closed": false,
           "slots": null,
           "inferredFrom": {
@@ -6735,21 +6757,6 @@
       "networkClaims": [],
       "notes": "Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation). Vente des billets jusqu'à 15 min avant l'évacuation. Réseau de 15 piscines.",
       "resolved": [
-        {
-          "date": "2026-11-26",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-11-27",
           "day": "friday",
@@ -6899,7 +6906,7 @@
           "closed": false,
           "exceptional": false,
           "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent — chaque entrée est reversée au profit de l'AFM-Téléthon."
+            "Samedi 5 décembre : Téléthon — toutes les piscines du réseau se mobilisent, l'intégralité des recettes des entrées sera reversée à l'AFM-Téléthon."
           ]
         },
         {
@@ -6975,6 +6982,26 @@
             {
               "start": "12:00",
               "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-11",
+          "day": "friday",
+          "period": "term",
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": null
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
               "label": null
             }
           ],
