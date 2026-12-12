@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-11T20:24:37.421Z",
+  "generatedAt": "2026-12-12T19:13:26.429Z",
   "window": {
-    "start": "2026-12-04",
-    "end": "2026-12-18",
+    "start": "2026-12-05",
+    "end": "2026-12-19",
     "dates": [
-      "2026-12-04",
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
@@ -18,15 +17,22 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-19"
     ]
   },
   "periodsInWindow": [
     {
       "period": "term",
       "label": null,
-      "start": "2026-12-04",
+      "start": "2026-12-05",
       "end": "2026-12-18"
+    },
+    {
+      "period": "short_holidays",
+      "label": "Vacances de Noël",
+      "start": "2026-12-19",
+      "end": "2026-12-19"
     }
   ],
   "pools": [
@@ -254,39 +260,12 @@
           "description": "Fermeture de l'établissement (1er mai)",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Horaires de l'établissement. Le bassin ludique a des horaires spécifiques : en période scolaire du lundi au vendredi 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; pendant les vacances scolaires du lundi au vendredi 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. L'évacuation des bassins s'effectue 30 min avant la fermeture. La vente des billets se termine à 20h30 du lundi au vendredi et 18h15 le week-end. 2 bassins : « Vénus » (50m, natation sportive) et bassin ludique (loisirs).",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "21:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -300,9 +279,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -502,6 +479,21 @@
             {
               "start": "09:00",
               "end": "21:30",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "19:15",
               "label": null
             }
           ],
@@ -516,22 +508,45 @@
       "name": "Centre aquatique Neptune",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/centre-aquatique-neptune",
       "status": "ok",
-      "scrapedAt": "2026-12-07T14:36:14.933Z",
+      "scrapedAt": "2026-12-12T19:13:09.355Z",
       "sourceHash": "440d122a938299d06030d3ec91653230",
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "description": "Fermeture pour des opérations de maintenance (vacances de Noël). Les horaires habituels s'appliquent à partir du mardi 22 décembre.",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [
+        {
+          "period": "short_holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        }
+      ],
+      "networkClaims": [],
+      "notes": "La page donne les horaires du bassin extérieur 50 m ET des bassins intérieurs séparément, sans horaires d'établissement globaux. Le schéma enregistré correspond à l'amplitude la plus large par jour entre les deux espaces (indiquée dans les labels). Horaires bassin extérieur 50 m : Lundi 9h–14h30 et 17h–20h, Mardi 11h–14h30, Mercredi 11h–16h, Jeudi 11h–14h30 et 17h–20h, Vendredi 11h–14h30, Samedi 9h–13h, Dimanche fermé. Bassins intérieurs : Lundi 9h–14h, Mardi 12h–14h et 17h–20h, Mercredi 12h–16h, Jeudi 12h–14h, Vendredi 12h–14h et 17h–20h, Samedi 9h–13h, Dimanche 9h–13h. Horaires applicables à partir du lundi 31 août 2026. La page ne distingue pas période scolaire / vacances pour le schéma hebdomadaire.",
       "periods": {
         "term": {
           "monday": [
             {
               "start": "09:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-14h30 et 17h-20h)"
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 9h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "tuesday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -541,23 +556,28 @@
           ],
           "wednesday": [
             {
-              "start": "12:00",
+              "start": "11:00",
               "end": "16:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-16h)"
+              "label": "Bassin extérieur 50 m (intérieurs 12h–16h)"
             }
           ],
           "thursday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30 et 17h-20h)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "friday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -569,14 +589,14 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-13h)"
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "sunday": [
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : fermé)"
+              "label": "Bassins intérieurs"
             }
           ]
         },
@@ -584,15 +604,20 @@
           "monday": [
             {
               "start": "09:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-14h30 et 17h-20h)"
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 9h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "tuesday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -602,23 +627,28 @@
           ],
           "wednesday": [
             {
-              "start": "12:00",
+              "start": "11:00",
               "end": "16:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-16h)"
+              "label": "Bassin extérieur 50 m (intérieurs 12h–16h)"
             }
           ],
           "thursday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30 et 17h-20h)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "friday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -630,14 +660,14 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-13h)"
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "sunday": [
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : fermé)"
+              "label": "Bassins intérieurs"
             }
           ]
         },
@@ -645,15 +675,20 @@
           "monday": [
             {
               "start": "09:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-14h30 et 17h-20h)"
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 9h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "tuesday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -663,23 +698,28 @@
           ],
           "wednesday": [
             {
-              "start": "12:00",
+              "start": "11:00",
               "end": "16:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-16h)"
+              "label": "Bassin extérieur 50 m (intérieurs 12h–16h)"
             }
           ],
           "thursday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30 et 17h-20h)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "friday": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -691,63 +731,19 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-13h)"
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "sunday": [
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : fermé)"
+              "label": "Bassins intérieurs"
             }
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-10",
-          "end": null,
-          "description": "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "Les horaires s'appliquent à partir du lundi 31 août 2026. La page distingue deux zones (bassin extérieur 50 m et bassins intérieurs) sans horaires globaux d'établissement : les créneaux enregistrés reprennent les bassins intérieurs (ouverts le plus largement sur l'année, notamment le dimanche) ; les horaires du bassin extérieur figurent dans les labels. Aucune distinction de période scolaire/vacances n'est donnée.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": "Bassins intérieurs"
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -756,14 +752,12 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-13h)"
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -773,7 +767,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : fermé)"
+              "label": "Bassins intérieurs"
             }
           ],
           "closed": false,
@@ -787,8 +781,13 @@
           "slots": [
             {
               "start": "09:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-14h30 et 17h-20h)"
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 9h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "closed": false,
@@ -801,9 +800,9 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -821,9 +820,9 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
+              "start": "11:00",
               "end": "16:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-16h)"
+              "label": "Bassin extérieur 50 m (intérieurs 12h–16h)"
             }
           ],
           "closed": false,
@@ -834,12 +833,21 @@
           "date": "2026-12-10",
           "day": "thursday",
           "period": "term",
-          "slots": [],
-          "closed": true,
+          "slots": [
+            {
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
+            }
+          ],
+          "closed": false,
           "exceptional": false,
-          "events": [
-            "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles"
-          ]
+          "events": []
         },
         {
           "date": "2026-12-11",
@@ -847,9 +855,9 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -869,7 +877,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-13h)"
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "closed": false,
@@ -884,7 +892,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassins intérieurs (extérieur 50 m : fermé)"
+              "label": "Bassins intérieurs"
             }
           ],
           "closed": false,
@@ -898,8 +906,13 @@
           "slots": [
             {
               "start": "09:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 9h-14h30 et 17h-20h)"
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 9h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "closed": false,
@@ -912,9 +925,9 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
@@ -932,9 +945,9 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
+              "start": "11:00",
               "end": "16:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-16h)"
+              "label": "Bassin extérieur 50 m (intérieurs 12h–16h)"
             }
           ],
           "closed": false,
@@ -947,9 +960,14 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30 et 17h-20h)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassin extérieur 50 m"
             }
           ],
           "closed": false,
@@ -962,14 +980,29 @@
           "period": "term",
           "slots": [
             {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs (extérieur 50 m : 11h-14h30)"
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m (intérieurs 12h–14h)"
             },
             {
               "start": "17:00",
               "end": "20:00",
               "label": "Bassins intérieurs"
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
+              "label": "Bassin extérieur et bassins intérieurs"
             }
           ],
           "closed": false,
@@ -1150,44 +1183,11 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
-        }
-      ],
+      "events": [],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de Noël est disponible en PDF (dates non précisées dans le texte).",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -1201,9 +1201,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -1419,6 +1417,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -1427,8 +1440,66 @@
       "name": "Piscine Héraclès",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles",
       "status": "ok",
-      "scrapedAt": "2026-12-07T14:36:27.209Z",
+      "scrapedAt": "2026-12-12T19:13:22.769Z",
       "sourceHash": "bf463d31f49faa290b271961ce261f35",
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "description": "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end",
+          "closed": false,
+          "slots": null
+        },
+        {
+          "start": "2026-12-25",
+          "end": null,
+          "description": "Vendredi 25 décembre : fermeture",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2027-01-01",
+          "end": null,
+          "description": "Vendredi 1er janvier : fermeture",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2026-12-24",
+          "end": null,
+          "description": "Jeudi 24 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2026-12-31",
+          "end": null,
+          "description": "Jeudi 31 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        }
+      ],
+      "periodOverrides": [
+        {
+          "period": "short_holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        }
+      ],
+      "networkClaims": [],
+      "notes": "Le dispositif de mise à l'eau pour les personnes à mobilité réduite est momentanément indisponible. L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation) ; la vente des billets se termine 15 min avant l'évacuation. Pendant les vacances de Noël (21/12/2026-03/01/2027), ouverture 10h30-19h en semaine et horaires habituels le week-end.",
       "periods": {
         "term": {
           "monday": [
@@ -1594,55 +1665,7 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Téléthon : chaque entrée compte, les recettes sont reversées à l'AFM-Téléthon. Nage libre aux horaires habituels.",
-          "closed": false,
-          "slots": null
-        },
-        {
-          "start": "2026-12-10",
-          "end": null,
-          "description": "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles.",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "scope": "all_pools",
-          "pools": [],
-          "closed": false,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-        }
-      ],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le dispositif de mise à l'eau pour les personnes à mobilité réduite est momentanément indisponible.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -1656,9 +1679,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Téléthon : chaque entrée compte, les recettes sont reversées à l'AFM-Téléthon. Nage libre aux horaires habituels."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -1729,12 +1750,16 @@
           "date": "2026-12-10",
           "day": "thursday",
           "period": "term",
-          "slots": [],
-          "closed": true,
+          "slots": [
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
           "exceptional": false,
-          "events": [
-            "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-11",
@@ -1864,6 +1889,21 @@
             {
               "start": "17:00",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
               "label": null
             }
           ],
@@ -2052,44 +2092,12 @@
           "description": "Fermeture technique – Vacances de Noël : opérations d’entretien et de maintenance des équipements",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Bassin de 25 mètres avec 4 couloirs. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Réseau de 15 piscines.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -2103,9 +2111,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -2315,6 +2321,21 @@
             {
               "start": "17:00",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
               "label": null
             }
           ],
@@ -2459,44 +2480,11 @@
           "sunday": []
         }
       },
-      "events": [
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
-        }
-      ],
+      "events": [],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "La piscine est fermée durant les grandes vacances scolaires (été). L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation) ; la vente des billets se termine 15 min avant l'évacuation. Le statut affiché en haut de page est « Fermé au public » (probablement l'état au moment de la consultation).",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -2510,9 +2498,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -2732,6 +2718,21 @@
             {
               "start": "17:00",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
               "label": null
             }
           ],
@@ -2931,39 +2932,12 @@
               "label": null
             }
           ]
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture, 30 min en cas de forte fréquentation. La vente des billets se termine 15 min avant l'évacuation. Jeudi (période scolaire) : petit bassin jusqu'à 18h. Réseau de 15 piscines.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -2977,9 +2951,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -3186,6 +3158,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -3368,44 +3355,12 @@
           "description": "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de Noël est téléchargeable (dates non précisées sur la page).",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -3419,9 +3374,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -3633,6 +3586,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -3821,39 +3789,12 @@
               "label": null
             }
           ]
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le 10 décembre, fermeture de 12h à 14h ; les horaires exceptionnels (14h-20h) correspondent à la reprise après la fermeture partielle en période scolaire (lundi/jeudi), à adapter selon le jour.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -3867,9 +3808,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -4082,6 +4021,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -4264,44 +4218,12 @@
           "description": "En raison de l'organisation des élections professionnelles, l'établissement sera fermé au public de 12 h à 14 h.",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Modification des horaires : les lundis et mardis, l'ouverture au public se fait désormais à 12h au lieu de 11h15 (horaires du tableau déjà à jour). Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Bassin de 25 m, 4 couloirs, type tournesol.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -4315,9 +4237,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -4529,6 +4449,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -4677,18 +4612,6 @@
           "description": "Fermeture technique pour opérations d'entretien et de maintenance des équipements (vacances de Noël)",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
@@ -4696,30 +4619,13 @@
       "notes": "À compter du lundi 31 août 2026, passage aux horaires d'hiver (ouverture au public du lundi au vendredi 11h30-14h30, fermé samedi et dimanche). Bassin extérieur de 25m chauffé à 27° minimum. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Les dates exactes des périodes d'été ne sont pas précisées sur la page.",
       "resolved": [
         {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:30",
-              "end": "14:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-05",
           "day": "saturday",
           "period": "term",
           "slots": [],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -4894,6 +4800,15 @@
               "label": null
             }
           ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [],
           "closed": false,
           "exceptional": false,
           "events": []
@@ -5090,39 +5005,12 @@
               "label": null
             }
           ]
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture en période scolaire, 30 min en période estivale. La vente des billets se termine 15 min avant l'évacuation en période scolaire, 30 min en période estivale. Réseau de 15 piscines. Un programme des vacances de Noël est téléchargeable (dates non précisées sur la page). L'événement du 10 décembre : la fermeture 12h-14h chevauche les horaires petites vacances (10:30-19:00); les créneaux indiqués supposent la période petites vacances.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -5136,9 +5024,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -5356,6 +5242,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -5543,39 +5444,12 @@
           "description": "Fermeture au public en raison de l'organisation des élections professionnelles, de 12h à 14h.",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Modification des horaires : tous les jeudis, l'ouverture au public se fait à 12h au lieu de 11h30 (les cours sont maintenus). Les horaires du jeudi term-time (12:00-14:00 / 16:30-20:00) tiennent déjà compte de cette ouverture à 12h. L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation) ; vente des billets jusqu'à 15 min avant l'évacuation. Mardi term-time : la fin «1400» semble être une coquille pour 14:00.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:30",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -5589,9 +5463,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -5808,6 +5680,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "14:00",
+              "end": "18:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -5990,39 +5877,12 @@
           "description": "Fermeture au public de 11h à 14h en raison de l'organisation des élections professionnelles.",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Bassin ludique accessible à partir de 17h les lundis et jeudis. Partiellement inaccessible aux heures de cours. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets terminée 15 min avant l'évacuation. La fermeture du 10 décembre est de 11h à 14h uniquement.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -6036,9 +5896,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -6239,6 +6097,21 @@
             {
               "start": "12:00",
               "end": "14:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
               "label": null
             }
           ],
@@ -6460,44 +6333,12 @@
           "description": "Fermeture (jour férié).",
           "closed": true,
           "slots": null
-        },
-        {
-          "start": "2026-12-05",
-          "end": null,
-          "description": "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon.",
-          "closed": false,
-          "slots": null,
-          "inferredFrom": {
-            "poolId": "heracles",
-            "poolName": "Piscine Héraclès",
-            "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-heracles"
-          }
         }
       ],
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Les 2 et 3 janvier 2027 : horaires habituels.",
       "resolved": [
-        {
-          "date": "2026-12-04",
-          "day": "friday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-05",
           "day": "saturday",
@@ -6511,9 +6352,7 @@
           ],
           "closed": false,
           "exceptional": false,
-          "events": [
-            "Samedi 5 décembre : à l'occasion du Téléthon, toutes les piscines du réseau se mobilisent. Chaque entrée est reversée au profit de l'AFM-Téléthon."
-          ]
+          "events": []
         },
         {
           "date": "2026-12-06",
@@ -6723,6 +6562,21 @@
             {
               "start": "17:00",
               "end": "20:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2026-12-19",
+          "day": "saturday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "13:00",
               "label": null
             }
           ],
