@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T23:59:40.693Z",
+  "generatedAt": "2026-12-16T15:01:46.438Z",
   "window": {
     "start": "2026-12-09",
     "end": "2026-12-23",
@@ -41,7 +41,7 @@
       "name": "Piscine Olympique Angelotti",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-olympique-angelotti",
       "status": "ok",
-      "scrapedAt": "2026-12-09T17:35:46.646Z",
+      "scrapedAt": "2026-12-16T15:01:16.697Z",
       "sourceHash": "cb4e942f77faf4ed3be71c2d1ab94140",
       "periods": {
         "term": {
@@ -217,14 +217,14 @@
         {
           "start": "2026-12-25",
           "end": null,
-          "description": "Fermeture exceptionnelle de l'équipement (25 décembre)",
+          "description": "Fermeture exceptionnelle de l'équipement",
           "closed": true,
           "slots": null
         },
         {
           "start": "2027-01-01",
           "end": null,
-          "description": "Fermeture exceptionnelle de l'équipement (1er janvier)",
+          "description": "Fermeture exceptionnelle de l'équipement",
           "closed": true,
           "slots": null
         },
@@ -264,7 +264,7 @@
       ],
       "periodOverrides": [],
       "networkClaims": [],
-      "notes": "Horaires de l'établissement. Le bassin ludique a des horaires spécifiques : en période scolaire du lundi au vendredi 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; pendant les vacances scolaires du lundi au vendredi 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. L'évacuation des bassins s'effectue 30 min avant la fermeture. La vente des billets se termine à 20h30 du lundi au vendredi et 18h15 le week-end. 2 bassins : « Vénus » (50m, natation sportive) et bassin ludique (loisirs).",
+      "notes": "Horaires de l'établissement. Le bassin ludique a des horaires spécifiques — Période scolaire : du lundi au vendredi 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; Vacances scolaires : du lundi au vendredi 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. L'évacuation des bassins s'effectue 30 min avant la fermeture. Vente des billets jusqu'à 20h30 du lundi au vendredi et 18h15 le week-end. 2 bassins : « Vénus » (50m, natation sportive) et bassin ludique (loisirs).",
       "resolved": [
         {
           "date": "2026-12-09",
@@ -508,8 +508,26 @@
       "name": "Centre aquatique Neptune",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/centre-aquatique-neptune",
       "status": "ok",
-      "scrapedAt": "2026-12-14T20:21:04.106Z",
-      "sourceHash": "de00e282f9ff79529a1b160dc27a7bda",
+      "scrapedAt": "2026-12-16T15:01:36.723Z",
+      "sourceHash": "440d122a938299d06030d3ec91653230",
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "description": "Fermeture pour des opérations de maintenance",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [
+        {
+          "period": "short_holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        }
+      ],
+      "networkClaims": [],
+      "notes": "Horaires applicables à partir du lundi 31 août 2026. Les horaires indiquent à la fois le bassin extérieur 50 m et les bassins intérieurs ; les créneaux enregistrés combinent les deux espaces (label précisant l'espace). Un \\\"Programme des Vacances de Noël\\\" est disponible en PDF (horaires spécifiques non détaillés dans le texte) ; à partir du mardi 22 décembre 2026 des horaires des vacances de Noël s'appliquent, non détaillés sur la page.",
       "periods": {
         "term": {
           "monday": [
@@ -596,12 +614,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "09:00",
-              "end": "13:00",
-              "label": "Bassins intérieurs"
+              "label": "Bassin extérieur 50 m / Bassins intérieurs"
             }
           ],
           "sunday": [
@@ -697,12 +710,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "09:00",
-              "end": "13:00",
-              "label": "Bassins intérieurs"
+              "label": "Bassin extérieur 50 m / Bassins intérieurs"
             }
           ],
           "sunday": [
@@ -798,12 +806,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "09:00",
-              "end": "13:00",
-              "label": "Bassins intérieurs"
+              "label": "Bassin extérieur 50 m / Bassins intérieurs"
             }
           ],
           "sunday": [
@@ -815,24 +818,6 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": null,
-          "description": "Fermeture pour des opérations de maintenance (vacances de Noël). Horaires habituels applicables à partir du mardi 22 décembre.",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [
-        {
-          "period": "short_holidays",
-          "start": "2026-12-21",
-          "end": "2027-01-03"
-        }
-      ],
-      "networkClaims": [],
-      "notes": "Horaires applicables à partir du lundi 31 août 2026. La page distingue deux zones (bassin extérieur 50 m et bassins intérieurs) sans horaires d'établissement global ; les deux ont été repris avec leurs labels respectifs. Le dimanche, seuls les bassins intérieurs sont ouverts (bassin extérieur fermé). La page ne distingue pas les périodes scolaires/vacances pour les horaires hebdomadaires : le même horaire est repris partout.",
       "resolved": [
         {
           "date": "2026-12-09",
@@ -912,12 +897,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "09:00",
-              "end": "13:00",
-              "label": "Bassins intérieurs"
+              "label": "Bassin extérieur 50 m / Bassins intérieurs"
             }
           ],
           "closed": false,
@@ -1067,12 +1047,7 @@
             {
               "start": "09:00",
               "end": "13:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "09:00",
-              "end": "13:00",
-              "label": "Bassins intérieurs"
+              "label": "Bassin extérieur 50 m / Bassins intérieurs"
             }
           ],
           "closed": false,
@@ -1102,7 +1077,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture pour des opérations de maintenance (vacances de Noël). Horaires habituels applicables à partir du mardi 22 décembre."
+            "Fermeture pour des opérations de maintenance"
           ]
         },
         {
@@ -2470,7 +2445,7 @@
       "name": "Piscine Pitot",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-pitot",
       "status": "ok",
-      "scrapedAt": "2026-12-09T17:35:55.831Z",
+      "scrapedAt": "2026-12-16T15:01:44.929Z",
       "sourceHash": "23c575626e0356ce539f58543b6f8362",
       "periods": {
         "term": {
@@ -2603,7 +2578,7 @@
       "events": [],
       "periodOverrides": [],
       "networkClaims": [],
-      "notes": "La piscine est fermée durant les grandes vacances scolaires (été). L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation) ; la vente des billets se termine 15 min avant l'évacuation. Le statut affiché en haut de page est « Fermé au public » (probablement l'état au moment de la consultation).",
+      "notes": "Fermée durant les grandes vacances scolaires (pas d'horaires d'été). L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. La page indique « Fermé au public » en en-tête (statut au moment de la consultation).",
       "resolved": [
         {
           "date": "2026-12-09",
