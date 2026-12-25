@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-24T11:09:44.529Z",
+  "generatedAt": "2026-12-25T11:18:52.182Z",
   "window": {
-    "start": "2026-12-17",
-    "end": "2026-12-31",
+    "start": "2026-12-18",
+    "end": "2027-01-01",
     "dates": [
-      "2026-12-17",
       "2026-12-18",
       "2026-12-19",
       "2026-12-20",
@@ -18,21 +17,22 @@
       "2026-12-28",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-01"
     ]
   },
   "periodsInWindow": [
     {
       "period": "term",
       "label": null,
-      "start": "2026-12-17",
+      "start": "2026-12-18",
       "end": "2026-12-18"
     },
     {
       "period": "short_holidays",
       "label": "Vacances de Noël",
       "start": "2026-12-19",
-      "end": "2026-12-31"
+      "end": "2027-01-01"
     }
   ],
   "pools": [
@@ -41,7 +41,7 @@
       "name": "Piscine Olympique Angelotti",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-olympique-angelotti",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLSpwXzTRcKvWX52gWBg\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMJgf8Vr4LTsRU4tniw\"}",
       "periods": {
         "term": {
           "monday": [
@@ -267,21 +267,6 @@
       "scrapedAt": "2026-12-16T15:01:16.697Z",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "21:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -500,6 +485,17 @@
           "events": [
             "Modification des horaires : fermeture de l'établissement à 16h30 (évacuation des bassins à 16h)"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture exceptionnelle de l'équipement"
+          ]
         }
       ]
     },
@@ -508,7 +504,7 @@
       "name": "Centre aquatique Neptune",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/centre-aquatique-neptune",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLSqmXkoeBGzPuCDpnyi\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMKWRkYTK7yR4ZSjVT2\"}",
       "periods": {
         "term": {
           "monday": [
@@ -820,31 +816,6 @@
       "scrapedAt": "2026-12-16T15:01:36.723Z",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:00",
-              "end": "14:30",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": "Bassin extérieur 50 m"
-            },
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": "Bassins intérieurs"
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -1129,6 +1100,31 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "11:00",
+              "end": "14:30",
+              "label": "Bassin extérieur 50 m"
+            },
+            {
+              "start": "12:00",
+              "end": "14:00",
+              "label": "Bassins intérieurs"
+            },
+            {
+              "start": "17:00",
+              "end": "20:00",
+              "label": "Bassins intérieurs"
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -1137,7 +1133,7 @@
       "name": "Piscine Poséidon",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-poseidon",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLSrbQadA5JD1bqUhPyr\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMLLCNiP161gWvjWnLa\"}",
       "periods": {
         "term": {
           "monday": [
@@ -1309,21 +1305,6 @@
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de Noël est disponible en téléchargement (dates non précisées sur la page).",
       "scrapedAt": "2026-12-17T10:44:36.544Z",
       "resolved": [
-        {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-18",
           "day": "friday",
@@ -1527,6 +1508,21 @@
         {
           "date": "2026-12-31",
           "day": "thursday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "19:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
           "period": "short_holidays",
           "slots": [
             {
@@ -1773,21 +1769,6 @@
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le dispositif de mise à l'eau pour les personnes à mobilité réduite est momentanément indisponible.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -2020,6 +2001,18 @@
             "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
             "Fermeture à 16h30 (évacuation des bassins à 16h10)."
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
+            "Fermeture (vendredi 1er janvier)."
+          ]
         }
       ]
     },
@@ -2027,9 +2020,8 @@
       "id": "suzanne-berlioux",
       "name": "Piscine Suzanne Berlioux",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-suzanne-berlioux",
-      "status": "ok",
-      "scrapedAt": "2026-12-18T10:16:09.284Z",
-      "sourceHash": "f8cb86790a1ee13fe95c1b93d92ab84d",
+      "status": "stale",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMMAZikUdFx32t6PrtG\"}",
       "periods": {
         "term": {
           "monday": [
@@ -2207,22 +2199,8 @@
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Bassin de 25 mètres avec 4 couloirs.",
+      "scrapedAt": "2026-12-18T10:16:09.284Z",
       "resolved": [
-        {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-18",
           "day": "friday",
@@ -2393,6 +2371,17 @@
           "events": [
             "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements."
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements."
+          ]
         }
       ]
     },
@@ -2401,7 +2390,7 @@
       "name": "Piscine Pitot",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-pitot",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLSsSoSUjoJk1iLZqKvX\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMMy5gbaNibfhLWEaUz\"}",
       "periods": {
         "term": {
           "monday": [
@@ -2537,26 +2526,6 @@
       "scrapedAt": "2026-12-16T15:01:44.929Z",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "07:30",
-              "end": "09:00",
-              "label": null
-            },
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -2770,6 +2739,21 @@
           "closed": false,
           "exceptional": false,
           "events": []
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "19:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
         }
       ]
     },
@@ -2777,9 +2761,8 @@
       "id": "marcel-spilliaert",
       "name": "Piscine Marcel Spilliaert",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-marcel-spilliaert",
-      "status": "ok",
-      "scrapedAt": "2026-12-17T10:44:47.524Z",
-      "sourceHash": "54aa6b31735e614e305a357fcf6e9b4d",
+      "status": "stale",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMNoSHBydiP2nCfBiBc\"}",
       "periods": {
         "term": {
           "monday": [
@@ -2949,27 +2932,8 @@
       "periodOverrides": [],
       "networkClaims": [],
       "notes": "Bassin sportif de 25 m (5 couloirs) et un petit bassin. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Jeudi en période scolaire : petit bassin jusqu'à 18h.",
+      "scrapedAt": "2026-12-17T10:44:47.524Z",
       "resolved": [
-        {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": "petit bassin 18h"
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-18",
           "day": "friday",
@@ -3168,6 +3132,21 @@
         {
           "date": "2026-12-31",
           "day": "thursday",
+          "period": "short_holidays",
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "19:00",
+              "label": null
+            }
+          ],
+          "closed": false,
+          "exceptional": false,
+          "events": []
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
           "period": "short_holidays",
           "slots": [
             {
@@ -3368,21 +3347,6 @@
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -3573,6 +3537,17 @@
         {
           "date": "2026-12-31",
           "day": "thursday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique pour opérations d'entretien et de maintenance des équipements (vacances de Noël)."
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
           "period": "short_holidays",
           "slots": [],
           "closed": true,
@@ -3769,26 +3744,6 @@
       "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Piscine de type \\\"tournesol\\\" avec ouverture de la coupole en saison estivale.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -3946,6 +3901,17 @@
         {
           "date": "2026-12-31",
           "day": "thursday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements."
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
           "period": "short_holidays",
           "slots": [],
           "closed": true,
@@ -4142,21 +4108,6 @@
       "notes": "Modification des horaires : les lundis et mardis, l'ouverture au public se fait d\\u00e9sormais \\u00e0 12h au lieu de 11h15 (horaires p\\u00e9riode scolaire reportant ce changement). \\u00c9vacuation des bassins 20 min avant la fermeture (30 min en cas de forte fr\\u00e9quentation), vente des billets jusqu'\\u00e0 15 min avant l'\\u00e9vacuation. Bassin de 25 m, 4 couloirs.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:15",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -4326,6 +4277,17 @@
           "events": [
             "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+          ]
         }
       ]
     },
@@ -4481,21 +4443,6 @@
       "notes": "À compter du lundi 31 août 2026, passage aux horaires d'hiver (11h30-14h30 du lundi au vendredi, fermé samedi et dimanche). Bassin extérieur de 25m chauffé à 27° minimum. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Les horaires d'été ne précisent pas de dates exactes.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "11:30",
-              "end": "14:30",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -4641,6 +4588,17 @@
         {
           "date": "2026-12-31",
           "day": "thursday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique – Vacances de Noël : opérations d'entretien et de maintenance des équipements."
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
           "period": "short_holidays",
           "slots": [],
           "closed": true,
@@ -4870,26 +4828,6 @@
       "notes": "Évacuation des bassins 20 min avant la fermeture en période scolaire, 30 min en période estivale. La vente des billets se termine 15 min avant l'évacuation en période scolaire, 30 min en période estivale. Les 2 et 3 janvier 2027 : horaires habituels (samedi 14:00-18:00, dimanche 09:00-13:00).",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "17:00",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -5078,6 +5016,17 @@
           "events": [
             "Jeudi 31 décembre : évacuation des bassins à 16h10."
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture (jour férié)."
+          ]
         }
       ]
     },
@@ -5086,7 +5035,7 @@
       "name": "Piscine Alfred Nakache",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-alfred-nakache",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLStN1z2mzbXxQkPVXEw\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMPgLAzH3Yq2pTRjoQu\"}",
       "periods": {
         "term": {
           "monday": [
@@ -5272,26 +5221,6 @@
       "scrapedAt": "2026-12-15T23:59:26.827Z",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "16:30",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -5456,6 +5385,17 @@
           "events": [
             "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+          ]
         }
       ]
     },
@@ -5464,7 +5404,7 @@
       "name": "Piscine Alex Jany",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-alex-jany",
       "status": "stale",
-      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiLSuCBfXFkawQtKXD58f\"}",
+      "error": "400 {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.\"},\"request_id\":\"req_011CiNMQUnfqit9afQaT9e34\"}",
       "periods": {
         "term": {
           "monday": [
@@ -5690,26 +5630,6 @@
       "notes": "Bassin ludique accessible à partir de 17h les lundis et jeudis. Partiellement inaccessible aux heures de cours. Évacuation des bassins 20 min avant la fermeture (30 min en cas de forte fréquentation), vente des billets jusqu'à 15 min avant l'évacuation. Réseau de 14 piscines (Montpellier Méditerranée Métropole).",
       "scrapedAt": "2026-12-15T23:59:39.751Z",
       "resolved": [
-        {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            },
-            {
-              "start": "16:30",
-              "end": "20:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
         {
           "date": "2026-12-18",
           "day": "friday",
@@ -5938,6 +5858,18 @@
             "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
             "Jeudi 31 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)"
           ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
+            "Vendredi 1er janvier : fermeture"
+          ]
         }
       ]
     },
@@ -6160,21 +6092,6 @@
       "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Les samedis 2 et dimanche 3 janvier 2027 : horaires habituels.",
       "resolved": [
         {
-          "date": "2026-12-17",
-          "day": "thursday",
-          "period": "term",
-          "slots": [
-            {
-              "start": "12:00",
-              "end": "14:00",
-              "label": null
-            }
-          ],
-          "closed": false,
-          "exceptional": false,
-          "events": []
-        },
-        {
           "date": "2026-12-18",
           "day": "friday",
           "period": "term",
@@ -6367,6 +6284,17 @@
           "exceptional": true,
           "events": [
             "Jeudi 31 décembre : horaires réduits (évacuation des bassins à 16h10)."
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "day": "friday",
+          "period": "short_holidays",
+          "slots": [],
+          "closed": true,
+          "exceptional": false,
+          "events": [
+            "Fermeture (jour férié)."
           ]
         }
       ]
