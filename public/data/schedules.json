@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:39:15.180Z",
+  "generatedAt": "2026-12-27T10:55:55.448Z",
   "window": {
     "start": "2026-12-20",
     "end": "2027-01-03",
@@ -37,58 +37,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:37:07.538Z",
       "sourceHash": "cb4e942f77faf4ed3be71c2d1ab94140",
-      "events": [
-        {
-          "start": "2026-12-24",
-          "end": null,
-          "description": "Modification des horaires : fermeture de l'établissement à 16h30 (évacuation des bassins à 16h)",
-          "closed": false,
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "16:30",
-              "label": null
-            }
-          ]
-        },
-        {
-          "start": "2026-12-25",
-          "end": null,
-          "description": "Fermeture exceptionnelle de l'équipement (25 décembre)",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2026-12-31",
-          "end": null,
-          "description": "Modification des horaires : fermeture de l'établissement à 16h30 (évacuation des bassins à 16h)",
-          "closed": false,
-          "slots": [
-            {
-              "start": "09:00",
-              "end": "16:30",
-              "label": null
-            }
-          ]
-        },
-        {
-          "start": "2027-01-01",
-          "end": null,
-          "description": "Fermeture exceptionnelle de l'équipement (1er janvier)",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2027-05-01",
-          "end": null,
-          "description": "Fermeture de l'établissement (1er mai)",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "L'évacuation des bassins s'effectue 30 min avant la fermeture. Vente des billets jusqu'à 20h30 (lun-ven) et 18h15 (sam-dim). Horaires du bassin ludique — Période scolaire : lun-ven 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; Vacances scolaires : lun-ven 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. Le bassin Vénus (50m) est dédié à la natation sportive. Les horaires hebdomadaires enregistrés sont ceux de l'établissement.",
       "periods": {
         "term": {
           "monday": [
@@ -259,6 +207,58 @@
           ]
         }
       },
+      "events": [
+        {
+          "start": "2026-12-24",
+          "end": null,
+          "description": "Modification des horaires : fermeture de l'établissement à 16h30 (évacuation des bassins à 16h)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2026-12-25",
+          "end": null,
+          "description": "Fermeture exceptionnelle de l'équipement (25 décembre)",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2026-12-31",
+          "end": null,
+          "description": "Modification des horaires : fermeture de l'établissement à 16h30 (évacuation des bassins à 16h)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "09:00",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2027-01-01",
+          "end": null,
+          "description": "Fermeture exceptionnelle de l'équipement (1er janvier)",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2027-05-01",
+          "end": null,
+          "description": "Fermeture de l'établissement (1er mai)",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "L'évacuation des bassins s'effectue 30 min avant la fermeture. Vente des billets jusqu'à 20h30 (lun-ven) et 18h15 (sam-dim). Horaires du bassin ludique — Période scolaire : lun-ven 11:30-13:30 et 16:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15 ; Vacances scolaires : lun-ven 9:00-21:30, samedi 9:00-19:15, dimanche 9:00-13:15 et 15:00-19:15. Le bassin Vénus (50m) est dédié à la natation sportive. Les horaires hebdomadaires enregistrés sont ceux de l'établissement.",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -505,24 +505,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:37:28.362Z",
       "sourceHash": "440d122a938299d06030d3ec91653230",
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2026-12-21",
-          "description": "Fermeture pour des opérations de maintenance",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [
-        {
-          "period": "short_holidays",
-          "start": "2026-12-21",
-          "end": "2027-01-03"
-        }
-      ],
-      "networkClaims": [],
-      "notes": "Horaires applicables à partir du lundi 31 août 2026. La page donne les horaires du bassin extérieur 50 m et des bassins intérieurs, sans horaires d'établissement unifiés : les deux sont indiqués dans les labels. Un programme spécifique des vacances de Noël (à partir du mardi 22 décembre) est mentionné mais ses horaires détaillés ne sont pas donnés sur la page (voir PDF \\\"Programme des Vacances de Noël CAN\\\").",
       "periods": {
         "term": {
           "monday": [
@@ -828,6 +810,24 @@
           ]
         }
       },
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-21",
+          "description": "Fermeture pour des opérations de maintenance",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [
+        {
+          "period": "short_holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        }
+      ],
+      "networkClaims": [],
+      "notes": "Horaires applicables à partir du lundi 31 août 2026. La page donne les horaires du bassin extérieur 50 m et des bassins intérieurs, sans horaires d'établissement unifiés : les deux sont indiqués dans les labels. Un programme spécifique des vacances de Noël (à partir du mardi 22 décembre) est mentionné mais ses horaires détaillés ne sont pas donnés sur la page (voir PDF \\\"Programme des Vacances de Noël CAN\\\").",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -1149,10 +1149,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:37:38.046Z",
       "sourceHash": "42e8be4575a7bdb84537b9e731d3284a",
-      "events": [],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de Noël est disponible en PDF (dates/horaires non précisés sur la page).",
       "periods": {
         "term": {
           "monday": [
@@ -1318,6 +1314,10 @@
           ]
         }
       },
+      "events": [],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Un programme des vacances de Noël est disponible en PDF (dates/horaires non précisés sur la page).",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -1553,64 +1553,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:37:51.297Z",
       "sourceHash": "bf463d31f49faa290b271961ce261f35",
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2027-01-03",
-          "description": "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
-          "closed": false,
-          "slots": null
-        },
-        {
-          "start": "2026-12-25",
-          "end": null,
-          "description": "Vendredi 25 décembre : fermeture",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2027-01-01",
-          "end": null,
-          "description": "Vendredi 1er janvier : fermeture",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2026-12-24",
-          "end": null,
-          "description": "Jeudi 24 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
-          "closed": false,
-          "slots": [
-            {
-              "start": "10:30",
-              "end": "16:30",
-              "label": null
-            }
-          ]
-        },
-        {
-          "start": "2026-12-31",
-          "end": null,
-          "description": "Jeudi 31 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
-          "closed": false,
-          "slots": [
-            {
-              "start": "10:30",
-              "end": "16:30",
-              "label": null
-            }
-          ]
-        }
-      ],
-      "periodOverrides": [
-        {
-          "period": "short_holidays",
-          "start": "2026-12-21",
-          "end": "2027-01-03"
-        }
-      ],
-      "networkClaims": [],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le dispositif de mise à l'eau PMR est momentanément indisponible. Note : les horaires des vacances de Noël annoncés dans l'encadré (10h30-19h en semaine) diffèrent des horaires génériques \\\"petites vacances\\\" (10h30-19h).",
       "periods": {
         "term": {
           "monday": [
@@ -1776,6 +1718,64 @@
           ]
         }
       },
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "description": "Vacances de Noël : ouverture de 10h30 à 19h en semaine et aux horaires habituels le week-end.",
+          "closed": false,
+          "slots": null
+        },
+        {
+          "start": "2026-12-25",
+          "end": null,
+          "description": "Vendredi 25 décembre : fermeture",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2027-01-01",
+          "end": null,
+          "description": "Vendredi 1er janvier : fermeture",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2026-12-24",
+          "end": null,
+          "description": "Jeudi 24 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2026-12-31",
+          "end": null,
+          "description": "Jeudi 31 décembre : fermeture à 16h30 (évacuation des bassins à 16h10)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        }
+      ],
+      "periodOverrides": [
+        {
+          "period": "short_holidays",
+          "start": "2026-12-21",
+          "end": "2027-01-03"
+        }
+      ],
+      "networkClaims": [],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Le dispositif de mise à l'eau PMR est momentanément indisponible. Note : les horaires des vacances de Noël annoncés dans l'encadré (10h30-19h en semaine) diffèrent des horaires génériques \\\"petites vacances\\\" (10h30-19h).",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -2031,18 +2031,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:38:01.506Z",
       "sourceHash": "f8cb86790a1ee13fe95c1b93d92ab84d",
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2027-01-03",
-          "description": "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements.",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "Bassin de 25 mètres avec 4 couloirs. L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation des bassins.",
       "periods": {
         "term": {
           "monday": [
@@ -2208,6 +2196,18 @@
           ]
         }
       },
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "description": "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements.",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "Bassin de 25 mètres avec 4 couloirs. L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation des bassins.",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -3540,8 +3540,20 @@
       "name": "Piscine Jean Vivès",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-jean-vives",
       "status": "ok",
-      "scrapedAt": "2026-12-20T09:53:25.059Z",
+      "scrapedAt": "2026-12-27T10:55:43.380Z",
       "sourceHash": "b1e14f6119209360450ff995b5a012a8",
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "description": "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements.",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation des bassins.",
       "periods": {
         "term": {
           "monday": [
@@ -3707,18 +3719,6 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2027-01-03",
-          "description": "Fermeture technique – Vacances de Noël : fermeture pour des opérations d’entretien et de maintenance des équipements.",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant l'heure de fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Piscine de type \\\"tournesol\\\" avec ouverture de la coupole en saison estivale.",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -3896,8 +3896,20 @@
       "name": "Piscine Jean Taris",
       "url": "https://www.montpellier.fr/territoire/lieux-equipements/piscine-jean-taris",
       "status": "ok",
-      "scrapedAt": "2026-12-21T11:28:27.668Z",
+      "scrapedAt": "2026-12-27T10:55:54.662Z",
       "sourceHash": "c4e6503b2b2977c43017c1bbf87e416d",
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2027-01-03",
+          "description": "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements.",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "Modification des horaires : les lundis et mardis, l'ouverture au public se fait désormais à 12h au lieu de 11h15 (horaires reflétés ci-dessus). L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation), la vente des billets se termine 15 min avant l'évacuation. Bassin de 25 m avec 4 couloirs, type \\\"tournesol\\\". Réseau de 14 piscines.",
       "periods": {
         "term": {
           "monday": [
@@ -4063,18 +4075,6 @@
           ]
         }
       },
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2027-01-03",
-          "description": "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements.",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "Modification des horaires : les lundis et mardis, l'ouverture au public se fait d\\u00e9sormais \\u00e0 12h au lieu de 11h15 (horaires p\\u00e9riode scolaire reportant ce changement). \\u00c9vacuation des bassins 20 min avant la fermeture (30 min en cas de forte fr\\u00e9quentation), vente des billets jusqu'\\u00e0 15 min avant l'\\u00e9vacuation. Bassin de 25 m, 4 couloirs.",
       "resolved": [
         {
           "date": "2026-12-20",
@@ -4099,7 +4099,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4110,7 +4110,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4121,7 +4121,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4132,7 +4132,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4143,7 +4143,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4154,7 +4154,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4165,7 +4165,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4176,7 +4176,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4187,7 +4187,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4198,7 +4198,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4209,7 +4209,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4220,7 +4220,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4231,7 +4231,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         },
         {
@@ -4242,7 +4242,7 @@
           "closed": true,
           "exceptional": false,
           "events": [
-            "Fermeture technique – Vacances de Noël : la piscine sera fermée pour des opérations d’entretien et de maintenance des équipements."
+            "Fermeture technique – Vacances de Noël : fermeture pour des opérations d'entretien et de maintenance des équipements."
           ]
         }
       ]
@@ -5830,51 +5830,6 @@
       "status": "ok",
       "scrapedAt": "2026-12-27T09:39:15.179Z",
       "sourceHash": "c8e4e986381615db215d396204cad995",
-      "events": [
-        {
-          "start": "2026-12-21",
-          "end": "2026-12-27",
-          "description": "Fermeture technique pour opérations d'entretien et de maintenance des équipements (vacances de Noël)",
-          "closed": true,
-          "slots": null
-        },
-        {
-          "start": "2026-12-28",
-          "end": "2026-12-30",
-          "description": "Réouverture avec horaires spéciaux",
-          "closed": false,
-          "slots": [
-            {
-              "start": "10:30",
-              "end": "19:00",
-              "label": null
-            }
-          ]
-        },
-        {
-          "start": "2026-12-31",
-          "end": null,
-          "description": "Horaires spéciaux (évacuation des bassins à 16h10)",
-          "closed": false,
-          "slots": [
-            {
-              "start": "10:30",
-              "end": "16:30",
-              "label": null
-            }
-          ]
-        },
-        {
-          "start": "2027-01-01",
-          "end": null,
-          "description": "Fermeture (jour férié)",
-          "closed": true,
-          "slots": null
-        }
-      ],
-      "periodOverrides": [],
-      "networkClaims": [],
-      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Les 2 et 3 janvier 2027 : horaires habituels.",
       "periods": {
         "term": {
           "monday": [
@@ -6040,6 +5995,51 @@
           ]
         }
       },
+      "events": [
+        {
+          "start": "2026-12-21",
+          "end": "2026-12-27",
+          "description": "Fermeture technique pour opérations d'entretien et de maintenance des équipements (vacances de Noël)",
+          "closed": true,
+          "slots": null
+        },
+        {
+          "start": "2026-12-28",
+          "end": "2026-12-30",
+          "description": "Réouverture avec horaires spéciaux",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "19:00",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2026-12-31",
+          "end": null,
+          "description": "Horaires spéciaux (évacuation des bassins à 16h10)",
+          "closed": false,
+          "slots": [
+            {
+              "start": "10:30",
+              "end": "16:30",
+              "label": null
+            }
+          ]
+        },
+        {
+          "start": "2027-01-01",
+          "end": null,
+          "description": "Fermeture (jour férié)",
+          "closed": true,
+          "slots": null
+        }
+      ],
+      "periodOverrides": [],
+      "networkClaims": [],
+      "notes": "L'évacuation des bassins s'effectue 20 min avant la fermeture (30 min en cas de forte fréquentation). La vente des billets se termine 15 min avant l'évacuation. Les 2 et 3 janvier 2027 : horaires habituels.",
       "resolved": [
         {
           "date": "2026-12-20",
